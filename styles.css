@@ -153,7 +153,7 @@ body {
 }
 
 .title {
-  font-size: clamp(32px, 4vw, 44px);
+  font-size: clamp(32px, 3vw, 44px);
   line-height: 1.1;
   letter-spacing: -0.03em;
   margin-bottom: 16px;
@@ -469,11 +469,11 @@ body {
 
 /* non retina displays */
 @media (min-width: 2500px) and (max-resolution: 1.24dppx) {
-  body { zoom: 2; }
-  .page { min-height: 50vh; }
+  body { zoom: 1.5; }
+  .page { min-height: 66.7vh; }
 }
 
 @media (min-width: 1920px) and (min-resolution: 1.25dppx) and (max-resolution: 1.74dppx) {
-  body { zoom: 1.5; }
-  .page { min-height: 66.667vh; }
+  body { zoom: 1.125; }
+  .page { min-height: 88.9vh; }
 }
