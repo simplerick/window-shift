@@ -68,7 +68,7 @@ function initAnimations() {
 
     const rate = direction === "forward" ? 1 : -1;
     anims.forEach(a => {
-      a.playbackRate = rate;
+      a.updatePlaybackRate(rate);
       a.play();          // continues or reverses smoothly
     });
   }

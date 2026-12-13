@@ -62,6 +62,7 @@ img {
   display: flex;        
   flex-direction: column;
   container-type: inline-size;
+  will-change: transform, opacity;
 }
 
 .app-window--top {
