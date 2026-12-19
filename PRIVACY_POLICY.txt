@@ -12,7 +12,7 @@ The application operates locally on your device and does not require an account.
 
 The WindowShift website may collect limited technical information necessary to operate, protect, and understand the usage of the website.
 
-The website uses Cloudflare services, including web analytics. Cloudflare may process technical information associated with requests to the website in accordance with its own privacy policy.
+The website uses the GoatCounter service for web analytics. GoatCounter may process technical information associated with requests to the website in accordance with its own privacy policy.
 
 WindowShift does not use this information to identify individual visitors.
 
