@@ -145,23 +145,8 @@
 		if (!url)
 			return warn('not counting because path callback returned null')
 
-		if (!navigator || !navigator.sendBeacon || !navigator.sendBeacon(url)) {
-			// This mostly fails due to being blocked by CSP; try again with an
-			// image-based fallback.
-			var img = document.createElement('img')
-			img.src = url
-			img.style.position = 'absolute'  // Affect layout less.
-			img.style.bottom = '0px'
-			img.style.width = '1px'
-			img.style.height = '1px'
-			img.loading = 'eager'
-			img.setAttribute('alt', '')
-			img.setAttribute('aria-hidden', 'true')
-
-			var rm = function() { if (img && img.parentNode) img.parentNode.removeChild(img) }
-			img.addEventListener('load', rm, false)
-			document.body.appendChild(img)
-		}
+		fetch(url, {method: 'POST', keepalive: true, credentials: 'omit'})
+			.catch(() => warn('request failed'))
 	}
 
 	// Get a query parameter.
